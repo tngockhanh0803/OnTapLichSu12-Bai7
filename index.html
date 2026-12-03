@@ -6,26 +6,27 @@
 <title>Ôn tập Lịch sử – Bài 7: Cuộc kháng chiến chống thực dân Pháp (1945–1954)</title>
 <style>
 :root{
-  --bg:#0c1018;--panel:#141a25;--panel2:#1a2230;--line:#2a3446;
-  --text:#e9eef6;--muted:#9eabbf;--gold:#ffd166;--blue:#7fd3ff;
+  --bg:#1f0807;--panel:#2b0d0b;--panel2:#3a1310;--line:#6a2b1f;
+  --text:#fdf1e1;--muted:#d8b48f;--gold:#f6c453;--blue:#ffb08a;
   --ok:#3ccf8e;--bad:#ff6b6b;--warn:#ffb347;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.55}
+body{margin:0;background:radial-gradient(ellipse 120% 70% at 50% 0%,#5a1610 0%,#2e0b09 45%,var(--bg) 100%) fixed,var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.55}
 button{font:inherit;color:inherit;cursor:pointer}
 .dt{color:var(--gold);font-weight:700;white-space:nowrap}
 .ev{color:var(--blue);font-weight:700}
 .kw{color:#fff;font-weight:700}
 
 /* ---------- Header ---------- */
-header{position:sticky;top:0;z-index:50;background:rgba(12,16,24,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(31,8,7,.94);backdrop-filter:blur(8px);border-bottom:2px solid #b8862b;box-shadow:0 2px 0 #5a1610}
 .hd-in{max-width:1200px;margin:0 auto;padding:12px 16px 0}
 .title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .title h1{margin:0;font-size:clamp(18px,3.2vw,28px);letter-spacing:.5px;font-weight:800;
-  background:linear-gradient(90deg,#ff7a59,#ffd166);-webkit-background-clip:text;background-clip:text;color:transparent}
+  background:linear-gradient(90deg,#ffe29a,#f6c453);-webkit-background-clip:text;background-clip:text;color:transparent}
 .title .sub{color:var(--muted);font-size:14px}
 .title .author{color:var(--muted);font-size:13px;font-style:italic;margin-top:2px}
+.title .author.src{font-size:12px;margin-top:0;opacity:.85}
 .title .help{margin-left:auto;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
 .title .help:hover{border-color:var(--gold)}
 nav{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
@@ -38,7 +39,7 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
 .btn{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600;transition:border-color .2s,background .2s}
 .btn:hover{border-color:var(--gold)}
-.btn.pri{background:#2b3c5c;border-color:#3d5a8a}
+.btn.pri{background:#8a2a1a;border-color:#c0602a}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .hint{color:var(--muted);font-size:13px}
 
@@ -48,11 +49,11 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .search input:focus{outline:none;border-color:var(--gold)}
 .search .cnt{font-size:13px;color:var(--muted);min-width:44px;text-align:center}
 #mmvp{position:relative;height:calc(100vh - 210px);min-height:420px;background:
-  radial-gradient(circle at 1px 1px,#1c2433 1px,transparent 0) 0 0/22px 22px,var(--panel);
+  radial-gradient(circle at 1px 1px,#3d1612 1px,transparent 0) 0 0/22px 22px,var(--panel);
   border:1px solid var(--line);border-radius:14px;overflow:hidden;touch-action:none;cursor:grab}
 #mmvp.drag{cursor:grabbing}
 #mmcv{position:absolute;left:0;top:0;transform-origin:0 0;width:max-content;padding:20px}
-.mm{--c:#ffd166}
+.mm{--c:#f6c453}
 .mm ul.ch,.mm>ul{list-style:none;margin:0;padding:0}
 .mm li{list-style:none}
 /* horizontal tree */
@@ -67,23 +68,24 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .mmwrap:not(.vert) .mm ul.ch::before{content:"";position:absolute;left:0;top:50%;width:30px;border-top:2px solid var(--c);opacity:.75}
 .mm li.closed>ul.ch{display:none!important}
 .nd{position:relative;border-radius:12px;padding:8px 12px;max-width:340px;min-width:120px;
-  background:color-mix(in srgb,var(--c) 12%,#141a25);border:1.5px solid color-mix(in srgb,var(--c) 55%,transparent);
+  background:color-mix(in srgb,var(--c) 12%,#2b0d0b);border:1.5px solid color-mix(in srgb,var(--c) 55%,transparent);
   transition:box-shadow .2s,border-color .2s}
 .nd .nt{font-weight:700;font-size:14.5px;line-height:1.35}
 .nd .nt .ev{color:#fff}
-.d0>.nd{background:linear-gradient(135deg,#7a2418,#a8471c);border:2px solid #ffd166;padding:16px 20px;max-width:260px;text-align:center;box-shadow:0 0 0 6px rgba(255,209,102,.08)}
+.d0>.nd{background:linear-gradient(135deg,#c4161c,#8e0f12);border:2px solid #f6c453;padding:16px 20px;max-width:260px;text-align:center;box-shadow:0 0 0 6px rgba(255,209,102,.08)}
 .d0>.nd .nt{font-size:18px;color:#fff;white-space:pre-line;letter-spacing:.3px}
+.d0>.nd .nt::before{content:"★";display:block;color:#f6c453;font-size:26px;line-height:1;margin-bottom:4px}
 .d1>.nd{background:var(--c);border-color:var(--c)}
 .d1>.nd .nt{color:#111;font-size:15.5px;font-weight:800}
-.d2>.nd{background:color-mix(in srgb,var(--c) 26%,#141a25)}
+.d2>.nd{background:color-mix(in srgb,var(--c) 26%,#2b0d0b)}
 .d2>.nd .nt{color:color-mix(in srgb,var(--c) 45%,#fff)}
 .d3>.nd .nt{color:color-mix(in srgb,var(--c) 35%,#fff)}
 .nd .pts{margin:6px 0 2px;padding-left:16px;font-size:13.5px;line-height:1.45}
 .nd .pts li{margin:3px 0;padding:0!important;display:list-item!important}
 .nd .pts li::before,.nd .pts li::after{display:none!important}
 .nd .tg{position:absolute;right:-13px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;
-  border:2px solid var(--c);background:#0c1018;color:var(--c);font-weight:800;font-size:15px;line-height:18px;padding:0;z-index:2}
-.d0>.nd .tg{border-color:#ffd166;color:#ffd166}
+  border:2px solid var(--c);background:#1f0807;color:var(--c);font-weight:800;font-size:15px;line-height:18px;padding:0;z-index:2}
+.d0>.nd .tg{border-color:#f6c453;color:#f6c453}
 .nd .tg:hover{background:var(--c);color:#111}
 .nd.has-c{cursor:pointer;user-select:none}
 .nd.has-c .nt{padding-right:8px}
@@ -91,7 +93,7 @@ main{max-width:1200px;margin:0 auto;padding:16px}
 .nd.has-c:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 li.closed>.nd.has-c{box-shadow:3px 3px 0 -1px color-mix(in srgb,var(--c) 45%,transparent)}
 /* thẻ từ khóa (mức cuối) */
-.nd.kwc{background:#101622;border:1px dashed color-mix(in srgb,var(--c) 55%,transparent);padding:6px 12px 6px 8px;max-width:330px;min-width:0}
+.nd.kwc{background:#240a09;border:1px dashed color-mix(in srgb,var(--c) 55%,transparent);padding:6px 12px 6px 8px;max-width:330px;min-width:0}
 .nd.kwc .pts{margin:0;font-size:14px;line-height:1.45}
 .nd.kwc .pts li{margin:4px 0}
 .nd.kwc .bd{font-size:10.5px;padding:0 5px}
@@ -124,7 +126,7 @@ li.ck{color:#ffc9c9;font-style:italic}
 /* ---------- Accordion ---------- */
 .sec{--c:#e05a47;margin-bottom:14px;border-radius:14px;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:var(--panel)}
 .sh{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border:none;padding:14px 16px;
-  background:linear-gradient(90deg,color-mix(in srgb,var(--c) 85%,#000) 0%,color-mix(in srgb,var(--c) 45%,#141a25) 100%)}
+  background:linear-gradient(90deg,color-mix(in srgb,var(--c) 85%,#000) 0%,color-mix(in srgb,var(--c) 45%,#2b0d0b) 100%)}
 .sh .num{flex:none;width:44px;height:44px;border-radius:12px;background:rgba(0,0,0,.28);border:2px solid rgba(255,255,255,.5);display:grid;place-items:center;font-size:22px;font-weight:900;color:#fff}
 .sh .st{flex:1;font-size:clamp(16px,2.4vw,20px);font-weight:800;color:#fff;letter-spacing:.3px;text-shadow:0 1px 2px rgba(0,0,0,.4)}
 .ic{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.25);position:relative}
@@ -136,8 +138,8 @@ li.ck{color:#ffc9c9;font-style:italic}
 .abi{overflow:hidden;min-height:0}
 .sec>.ab>.abi>.pad{padding:12px}
 .ai{margin:8px 0;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 30%,transparent);
-  background:color-mix(in srgb,var(--c) 7%,#141a25);border-left:4px solid var(--c)}
-.ai .ai{background:color-mix(in srgb,var(--c) 5%,#121721);border-left-width:3px}
+  background:color-mix(in srgb,var(--c) 7%,#2b0d0b);border-left:4px solid var(--c)}
+.ai .ai{background:color-mix(in srgb,var(--c) 5%,#2a0c0a);border-left-width:3px}
 .ah{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:none;border:none;padding:11px 12px}
 .ah .at{flex:1;font-weight:700;font-size:16px;color:color-mix(in srgb,var(--c) 35%,#fff)}
 .ah .ic{width:24px;height:24px;background:color-mix(in srgb,var(--c) 35%,transparent)}
@@ -147,7 +149,7 @@ li.ck{color:#ffc9c9;font-style:italic}
 .ai.qa.open>.ah .at::before{content:"✓"}
 ul.ln{margin:4px 0 6px;padding-left:20px}
 ul.ln li{margin:5px 0}
-ul.ln li.sub{margin-left:22px;list-style:circle;color:#d5dce8}
+ul.ln li.sub{margin-left:22px;list-style:circle;color:#f0d9c0}
 ul.ln li.hd{list-style:none;margin-left:-20px;margin-top:10px;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:.3px;border-bottom:1px dashed color-mix(in srgb,var(--c) 50%,transparent);padding-bottom:3px}
 ul.ln li.kq,ul.ln li.yn,ul.ln li.nt,ul.ln li.mt{list-style:none;margin-left:-20px;padding:6px 10px;border-radius:8px}
 ul.ln li.kq{background:rgba(60,207,142,.09);border-left:3px solid #3ccf8e}
@@ -158,8 +160,8 @@ ul.ln li.ck{list-style:none;margin-left:-20px;padding:6px 10px;border-radius:8px
 .quote{margin:10px 0;padding:12px 14px;border-left:4px solid var(--gold);background:rgba(255,209,102,.07);border-radius:8px;font-style:italic}
 
 /* ---------- Quiz ---------- */
-.qbar{position:sticky;top:calc(var(--hh,112px) + 6px);z-index:20;background:rgba(20,26,37,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.prog{flex:1 1 200px;height:10px;background:#0c1018;border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.qbar{position:sticky;top:calc(var(--hh,112px) + 6px);z-index:20;background:rgba(43,13,11,.96);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.prog{flex:1 1 200px;height:10px;background:#1f0807;border-radius:99px;overflow:hidden;border:1px solid var(--line)}
 .prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3b8ef0,#3ccf8e);transition:width .3s}
 .stat{font-size:14px;color:var(--muted)}
 .stat b{color:var(--text)}
@@ -175,9 +177,9 @@ ul.ln li.ck{list-style:none;margin-left:-20px;padding:6px 10px;border-radius:8px
 .opts{display:grid;gap:8px}
 @media(min-width:800px){.opts{grid-template-columns:1fr 1fr}}
 .op{display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--panel2);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;transition:border-color .15s,background .15s}
-.op:hover:not(:disabled){border-color:#5a6d8f}
-.op .ol{flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:#0c1018;font-weight:800;font-size:14px}
-.op.sel{border-color:var(--blue);background:#17304a}
+.op:hover:not(:disabled){border-color:#a06040}
+.op .ol{flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:#1f0807;font-weight:800;font-size:14px}
+.op.sel{border-color:var(--blue);background:#5a2a12}
 .op.sel .ol{background:var(--blue);color:#111}
 .op.cor{border-color:var(--ok);background:rgba(60,207,142,.14)}
 .op.cor .ol{background:var(--ok);color:#111}
@@ -185,11 +187,11 @@ ul.ln li.ck{list-style:none;margin-left:-20px;padding:6px 10px;border-radius:8px
 .op.inc .ol{background:var(--bad);color:#111}
 .op:disabled{cursor:default}
 .qrow{margin-top:10px;display:flex;gap:8px}
-.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:#101622;border:1px solid var(--line);font-size:15px}
+.ex{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:#240a09;border:1px solid var(--line);font-size:15px}
 .qc.done .ex{display:block}
 .ex .v{font-weight:800}
 .ex .v.r{color:var(--ok)}.ex .v.w{color:var(--bad)}
-.result{display:none;background:linear-gradient(135deg,#1b2a44,#24183c);border:1px solid #3d5a8a;border-radius:16px;padding:18px;margin-bottom:16px;text-align:center}
+.result{display:none;background:linear-gradient(135deg,#5a1a12,#3a0f0c);border:1px solid #c0602a;border-radius:16px;padding:18px;margin-bottom:16px;text-align:center}
 .result.on{display:block}
 .result .sc{font-size:46px;font-weight:900;color:var(--gold);line-height:1.1}
 .result p{margin:6px 0}
@@ -203,7 +205,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .dlg h3{margin:16px 0 6px;font-size:16.5px;color:var(--blue)}
 .dlg ol,.dlg ul{padding-left:22px}
 .dlg li{margin:4px 0}
-.dlg code{background:#0c1018;padding:1px 6px;border-radius:5px}
+.dlg code{background:#1f0807;padding:1px 6px;border-radius:5px}
 .dlg-f{padding:10px 20px;border-top:1px solid var(--line);text-align:right}
 footer{max-width:1200px;margin:10px auto 30px;padding:0 16px;color:var(--muted);font-size:13px;text-align:center}
 @media(max-width:720px){
@@ -224,6 +226,8 @@ footer{max-width:1200px;margin:10px auto 30px;padding:0 16px;color:var(--muted);
       <div class="ttl">
         <h1>CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP (1945–1954)</h1>
         <div class="author">Bài của Trương Ngọc Khánh 12A1 – THPT Nguyễn Huệ</div>
+        <div class="author src">Nguồn: Tài liệu hướng dẫn ôn thi tốt nghiệp THPT môn Lịch sử năm 2027 – thầy Trần Xuân Nhật</div>
+        <div class="author src">Website được xây dựng với sự hỗ trợ của trí tuệ nhân tạo Claude (Anthropic)</div>
       </div>
       <span class="sub">Bài 7 · Ôn tập Lịch sử</span>
       <button class="help" id="helpBtn">❓ Hướng dẫn</button>
