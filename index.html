@@ -25,6 +25,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(12,16,24,.94);backdrop-f
 .title h1{margin:0;font-size:clamp(18px,3.2vw,28px);letter-spacing:.5px;font-weight:800;
   background:linear-gradient(90deg,#ff7a59,#ffd166);-webkit-background-clip:text;background-clip:text;color:transparent}
 .title .sub{color:var(--muted);font-size:14px}
+.title .author{color:var(--muted);font-size:13px;font-style:italic;margin-top:2px}
 .title .help{margin-left:auto;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
 .title .help:hover{border-color:var(--gold)}
 nav{display:flex;gap:6px;margin-top:10px;overflow-x:auto}
@@ -220,7 +221,10 @@ footer{max-width:1200px;margin:10px auto 30px;padding:0 16px;color:var(--muted);
 <header>
   <div class="hd-in">
     <div class="title">
-      <h1>CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP (1945–1954)</h1>
+      <div class="ttl">
+        <h1>CUỘC KHÁNG CHIẾN CHỐNG THỰC DÂN PHÁP (1945–1954)</h1>
+        <div class="author">Bài của Trương Ngọc Khánh 12A1 – THPT Nguyễn Huệ</div>
+      </div>
       <span class="sub">Bài 7 · Ôn tập Lịch sử</span>
       <button class="help" id="helpBtn">❓ Hướng dẫn</button>
     </div>
@@ -306,15 +310,6 @@ footer{max-width:1200px;margin:10px auto 30px;padding:0 16px;color:var(--muted);
       <li>Nhấp đúp vào file, hoặc chuột phải → <b>Open with</b> → <b>Google Chrome</b> / <b>Microsoft Edge</b>.</li>
       <li>Toàn bộ mã nằm trong một file duy nhất, không cần Internet, không cần tài khoản. Có thể gửi file qua Zalo, Messenger, email, USB cho bạn bè.</li>
     </ol>
-    <h3>3. Đưa lên GitHub Pages (miễn phí, chia sẻ bằng đường link)</h3>
-    <ol>
-      <li>Tạo tài khoản miễn phí tại <code>github.com</code> và đăng nhập.</li>
-      <li>Bấm <b>New repository</b> → đặt tên (vd <code>on-tap-lich-su-bai7</code>) → chọn <b>Public</b> → <b>Create repository</b>.</li>
-      <li>Bấm <b>uploading an existing file</b> → kéo thả file <code>index.html</code> (giữ đúng tên <code>index.html</code>) → <b>Commit changes</b>.</li>
-      <li>Vào <b>Settings → Pages</b> → mục <i>Source</i> chọn <b>Deploy from a branch</b> → Branch <b>main</b>, thư mục <b>/(root)</b> → <b>Save</b>.</li>
-      <li>Chờ 1–2 phút, link sẽ có dạng <code>https://tên-tài-khoản.github.io/on-tap-lich-su-bai7/</code>. Gửi link này cho cả lớp; người xem không cần tài khoản.</li>
-    </ol>
-    <p class="hint">Link GitHub Pages dùng được lâu dài và miễn phí, chỉ cần không xóa repository.</p>
   </div>
   <div class="dlg-f"><button class="btn pri" id="helpClose">Đóng</button></div>
 </dialog>
